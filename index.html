@@ -91,9 +91,10 @@ transition: all 0.2s;
 .mic-btn:active { transform: scale(0.9); }
 .add-btn {
 padding: 0 18px; height: 36px; border-radius: 10px;
-background: var(–green); border: none; color: white;
+background: var(–green) !important; border: none; color: white !important;
 font-family: ‘Syne’, sans-serif; font-weight: 700; font-size: 0.85rem;
 cursor: pointer; transition: all 0.2s; white-space: nowrap;
+opacity: 1 !important; -webkit-appearance: none; appearance: none;
 }
 .add-btn:active { transform: scale(0.94); }
 
@@ -418,9 +419,9 @@ font-family: ‘Syne’, sans-serif; font-weight: 600;
 <header>
   <div class="logo">hand<span>la</span></div>
   <div class="header-actions">
-    <button class="icon-btn" id="btnImport" title="Importera text" onclick="openImport()">📋</button>
-    <button class="icon-btn" id="btnShare" title="Dela lista" onclick="openShare()">🔗</button>
-    <button class="icon-btn" id="btnSort" title="Sortera" onclick="toggleSort()">↕</button>
+    <button type="button" class="icon-btn" id="btnImport" title="Importera text" onclick="openImport()">📋</button>
+    <button type="button" class="icon-btn" id="btnShare" title="Dela lista" onclick="openShare()">🔗</button>
+    <button type="button" class="icon-btn" id="btnSort" title="Sortera" onclick="toggleSort()">↕</button>
   </div>
 </header>
 
@@ -435,8 +436,8 @@ font-family: ‘Syne’, sans-serif; font-weight: 600;
 <div class="voice-section">
   <div class="voice-bar">
     <input type="text" id="addInput" placeholder='Lägg till artikel eller "ta bort mjölk"…' autocomplete="off" autocorrect="off">
-    <button class="mic-btn" id="micBtn" onclick="toggleVoice()" title="Röstinmatning">🎤</button>
-    <button class="add-btn" onclick="handleTextAdd()">+ Lägg till</button>
+    <button type="button" class="mic-btn" id="micBtn" onclick="toggleVoice()" title="Röstinmatning">🎤</button>
+    <button type="button" class="add-btn" onclick="handleTextAdd()">+ Lägg till</button>
   </div>
 </div>
 <div class="voice-status" id="voiceStatus"></div>
@@ -446,7 +447,7 @@ font-family: ‘Syne’, sans-serif; font-weight: 600;
 <!-- BOTTOM BAR -->
 
 <div class="bottom-bar">
-  <button class="bottom-btn" onclick="clearChecked()">Rensa klara</button>
+  <button type="button" class="bottom-btn" onclick="clearChecked()">Rensa klara</button>
   <button class="bottom-btn primary" onclick="openConfirmNew()">Ny lista</button>
   <button class="bottom-btn success" onclick="openShare()">Dela 🔗</button>
 </div>
